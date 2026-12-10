@@ -1,4 +1,4 @@
-[![Plumber Score](https://score.getplumber.io/github.com/OWNER/REPO.svg)](https://score.getplumber.io/github.com/OWNER/REPO)
+[![Plumber Score](https://score.getplumber.io/github.com/ericpante/conflict.svg)](https://score.getplumber.io/github.com/OWNER/REPO)
 
 # `conflict` <img src="conflict_logo.png" align="right" height="138"/>
 
