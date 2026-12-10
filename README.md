@@ -1,3 +1,5 @@
+[![Plumber Score](https://score.getplumber.io/github.com/OWNER/REPO.svg)](https://score.getplumber.io/github.com/OWNER/REPO)
+
 # `conflict` <img src="conflict_logo.png" align="right" height="138"/>
 
 `conflict` looks for potential reviewers for a paper based on the abstract (or more), leveraging the [JANE](https://jane.biosemantics.org/index.php) and [OPENALEX](https://openalex.org/) APIs. It then looks for potential conflicts of interests among authors and reviewers using the OPENALEX API. `conflict` was built as a tool to assist [PCI](https://peercommunityin.org/) Recommenders ; the papers handled by PCI are already deposited in a public archive. The data passed to JANE is not stored, according to the author. No email address is parsed in `confict` because these data are not directly provided by [PubMed](https://pubmed.ncbi.nlm.nih.gov) or OPENALEX.
